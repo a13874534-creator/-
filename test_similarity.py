@@ -1,3 +1,4 @@
+#會跑出五張相似的圖
 import io
 import os
 import urllib.request
